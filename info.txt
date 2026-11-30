@@ -1,5 +1,0 @@
-ampere volt en ohm meter
-verglootglas 
-lamp
-breadboard
-powersuply 0-15V met potentiometer
