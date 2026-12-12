@@ -14,10 +14,9 @@ Knopkapje voor Tactile Pushbutton Switch Momentary - 12x12x7.3mm - Geel,Part,1,0
 Potmeterknop Zwart-Blauw Plat,Part,2,0.50,1.00,https://www.tinytronics.nl/nl/componenten/weerstanden/potmeters/potmeterknop-zwart-blauw-plat,TinyTronics,Grant,Knobs for Voltage & Current potentiometers
 Breadboard 830 points,Part,1,3.00,3.00,https://www.tinytronics.nl/nl/prototyping/breadboards/breadboard-830-points,TinyTronics,Grant,Mounted directly on PCB deck
 40 Pins header Male,Part,1,0.40,0.40,https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/male/40-pins-header-male,TinyTronics,Grant,Module & probe connections
-40 Pins header Female,Part,2,0.46,0.92,https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/40-pins-header-female,TinyTronics,Grant,PCB sockets for ESP32-C3, OLED, INA219 & power rails
-10Ω-1MΩ Weerstanden Set,Part,1,5.50,5.50,https://www.tinytronics.nl/nl/componenten/weerstanden/weerstanden-sets/10ohm-1mohm-weerstanden-set,TinyTronics,Grant,10k/2.2k/1k resistors for voltage divider, ohmmeter & LED data line
+40 Pins header Female,Part,2,0.46,0.92,https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/40-pins-header-female,TinyTronics,Grant,PCB sockets for ESP32-C3
+10Ω-1MΩ Weerstanden Set,Part,1,5.50,5.50,https://www.tinytronics.nl/nl/componenten/weerstanden/weerstanden-sets/10ohm-1mohm-weerstanden-set,TinyTronics,Grant,10k/2.2k/1k resistors for voltage divider
 Diode High-Speed 1N4148,Part,4,0.10,0.40,https://www.tinytronics.nl/nl/componenten/diodes/diode-high-speed-1n4148,TinyTronics,Grant,ADC input clamping protection
 75mm Magnifying Glass Lens,Part,1,5.42,5.42,https://www.amazon.com.be/dp/B07W4R4V2K,Amazon.com.be,Grant,75mm 4x lens integrated into 3D-printed overhead arm
-Custom ProtoDock Mainboard PCB (2-Layer FR4),PCB,1,9.50,9.50,https://jlcpcb.com/,JLCPCB,Grant,Custom 2-layer PCB designed in EasyEDA (manual routing, incl. shipping)
-3D Printed Enclosure, Articulated Arm & M3 Hardware,Case,1,0.00,0.00,https://github.com/,Self-funded,Self,PLA enclosure & arm printed on Bambu Lab P1S + owned M3 bolts/nuts
-Total,,,,58.29,,,,
+TinyTronics Shipping,Shipping,1,4.95,4.95,https://www.tinytronics.nl/,TinyTronics,Grant,Standard shipping to Belgium
+Total,,,,53.74,,,,
