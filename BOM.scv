@@ -1,0 +1,23 @@
+Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes
+ESP32-C3 SuperMini Plus Development Board - Gesoldeerde Headers,Part,1,5.00,5.00,https://www.tinytronics.nl/nl/development-boards/microcontroller-boards/met-wi-fi/esp32-c3-supermini-plus-development-board-met-gesoldeerde-headers,TinyTronics,Grant,Main microcontroller for OLED display & multimeter
+0.96 inch OLED Display 12864 pixels Blauw - I2C,Part,1,4.75,4.75,https://www.tinytronics.nl/nl/displays/oled/0.96-inch-oled-display-12864-pixels-blauw-i2c,TinyTronics,Grant,Live V/A/W/Ohm readout
+INA219 I2C DC Stroom- en spanningsmeter 3.2A Module,Part,1,5.00,5.00,https://www.tinytronics.nl/nl/sensoren/stroom-en-spanning/ina219-i2c-dc-stroom-en-spanningsmeter-3.2a-module,TinyTronics,Grant,High-side voltage & current sensing
+WS2812B Digitale 5050 RGB LED Ring - 16 LEDs,Part,1,5.00,5.00,https://www.tinytronics.nl/nl/verlichting/leds/leds-adresseerbaar/ws2812b-digitale-5050-rgb-led-ring-16-leds,TinyTronics,Grant,Task lighting & status indicator under magnifier lens
+DC-DC Verstelbare Step-down Buck Converter XL4015 5A - met Stroombegrenzer,Part,1,4.50,4.50,https://www.tinytronics.nl/nl/power/spanningsomvormers/step-down-converters/dc-dc-verstelbare-step-down-buck-converter-xl4015-5a-met-stroombegrenzer,TinyTronics,Grant,Adjustable CC/CV bench power supply stage
+USB PD Trigger Module,Part,1,4.00,4.00,https://www.tinytronics.nl/nl/power/voedingen/usb-c/usb-pd-trigger-module,TinyTronics,Grant,20V USB-C PD input trigger
+Mini DC-DC Verstelbare Step-down Buck Converter 3A MP1584,Part,1,1.50,1.50,https://www.tinytronics.nl/nl/power/spanningsomvormers/step-down-converters/mini-dc-dc-verstelbare-step-down-buck-converter-3a-mp1584,TinyTronics,Grant,Fixed 5V auxiliary rail for ESP32-C3 & WS2812B LED ring
+Standaard Tuimelschakelaar - MTS-103,Part,1,0.60,0.60,https://www.tinytronics.nl/nl/schakelaars/handmatige-schakelaars/tuimelschakelaars/standaard-tuimelschakelaar-mts-103,TinyTronics,Grant,Physical output enable switch
+Tactile Pushbutton Switch Momentary 4pin 12127.3mm,Part,2,0.15,0.30,https://www.tinytronics.nl/nl/schakelaars/handmatige-schakelaars/drukknoppen/tactile-pushbutton-switch-momentary-4pin-12127.3mm,TinyTronics,Grant,Multimeter mode & LED ring control buttons
+Knopkapje voor Tactile Pushbutton Switch Momentary - 12x12x7.3mm - Blauw,Part,1,0.15,0.15,https://www.tinytronics.nl/nl/schakelaars/handmatige-schakelaars/drukknoppen/knopkapje-voor-tactile-pushbutton-switch-momentary-12x12x7.3mm-blauw,TinyTronics,Grant,Cap for multimeter mode button
+Knopkapje voor Tactile Pushbutton Switch Momentary - 12x12x7.3mm - Geel,Part,1,0.15,0.15,https://www.tinytronics.nl/nl/schakelaars/handmatige-schakelaars/drukknoppen/knopkapje-voor-tactile-pushbutton-switch-momentary-12x12x7.3mm-geel,TinyTronics,Grant,Cap for LED ring button
+10kΩ Standaard Potmeter - 1 Kanaal - Lineair - 20mm,Part,2,0.50,1.00,https://www.tinytronics.nl/nl/componenten/weerstanden/potmeters/10kohm-standaard-potmeter-1-kanaal-lineair-20mm,TinyTronics,Grant,External Voltage & Current limit controls
+Potmeterknop Zwart-Blauw Plat,Part,2,0.50,1.00,https://www.tinytronics.nl/nl/componenten/weerstanden/potmeters/potmeterknop-zwart-blauw-plat,TinyTronics,Grant,Knobs for Voltage & Current potentiometers
+Breadboard 830 points,Part,1,3.00,3.00,https://www.tinytronics.nl/nl/prototyping/breadboards/breadboard-830-points,TinyTronics,Grant,Mounted directly on PCB deck
+40 Pins header Male,Part,1,0.40,0.40,https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/male/40-pins-header-male,TinyTronics,Grant,Module & probe connections
+40 Pins header Female,Part,2,0.46,0.92,https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/pin-headers/female/40-pins-header-female,TinyTronics,Grant,PCB sockets for ESP32-C3, OLED, INA219 & power rails
+10Ω-1MΩ Weerstanden Set,Part,1,5.50,5.50,https://www.tinytronics.nl/nl/componenten/weerstanden/weerstanden-sets/10ohm-1mohm-weerstanden-set,TinyTronics,Grant,10k/2.2k/1k resistors for voltage divider, ohmmeter & LED data line
+Diode High-Speed 1N4148,Part,4,0.10,0.40,https://www.tinytronics.nl/nl/componenten/diodes/diode-high-speed-1n4148,TinyTronics,Grant,ADC input clamping protection
+75mm Magnifying Glass Lens,Part,1,5.42,5.42,https://www.amazon.com.be/dp/B07W4R4V2K,Amazon.com.be,Grant,75mm 4x lens integrated into 3D-printed overhead arm
+Custom ProtoDock Mainboard PCB (2-Layer FR4),PCB,1,9.50,9.50,https://jlcpcb.com/,JLCPCB,Grant,Custom 2-layer PCB designed in EasyEDA (manual routing, incl. shipping)
+3D Printed Enclosure, Articulated Arm & M3 Hardware,Case,1,0.00,0.00,https://github.com/,Self-funded,Self,PLA enclosure & arm printed on Bambu Lab P1S + owned M3 bolts/nuts
+Total,,,,58.09,,,,
